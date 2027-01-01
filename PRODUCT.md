@@ -677,7 +677,7 @@ Some Windows buttons can only be clicked with a mouse. When Windows identifies o
 
 A Windows button that opens a dialog often answers only once that dialog has closed. After the app has been asked to press the button, Opensky waits less than half a second for the answer. Then it looks at the screen, as after a click with the pointer. It never presses twice.
 
-With **Share button names** on, your AI can pick a control directly from the current picture’s list. Opensky checks the same control in the same window and asks as usual. If a button chosen this way doesn’t support a direct press, Opensky pauses. On a Mac and on X11, it clicks such a button with the pointer instead, like a link, once the app confirms that it’s the same button.
+With **Share button names** on, your AI can pick a control directly from the current picture’s list. If rounding the center would point outside the control or make the target ambiguous, Opensky sends the exact center instead. Opensky checks the same control in the same window and asks as usual. If a button chosen this way doesn’t support a direct press, Opensky pauses. On a Mac and on X11, it clicks such a button with the pointer instead, like a link, once the app confirms that it’s the same button.
 
 On Windows, that list also has the entries of lists, such as the pages in Settings or the files in File Explorer. If an entry has a button of its own, the button comes first.
 
